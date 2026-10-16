@@ -1,10 +1,11 @@
+
 <div align="center">
 
 # Hi, I'm Alexandra! <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30px">
 
 ### Economist • Government Analytics Fellow • Data Science • Public Policy
 
-*Transforming data into evidence for better public decision-making.*
+*Transforming data into evidence for more effective and equitable public policies.*
 
 <p align="center">
 <a href="https://www.linkedin.com/in/alexandra-otero-flores-31937214a/" target="_blank">
@@ -18,57 +19,96 @@
 <a href="https://x.com/femrespondona" target="_blank">
 <img src="https://img.shields.io/badge/X-000000?style=flat-square&logo=x&logoColor=white"/>
 </a>
-
 </p>
 
 </div>
 
 ---
 
-I'm an economist working at the intersection of **data science, impact evaluation and public policy**.
+I'm a Peruvian economist working at the intersection of **data science, impact evaluation, gender equality and public policy**.
 
-My repositories focus on **reproducible analytical workflows, statistical programming, survey design and data-driven solutions** that support evidence-based decision-making, with a particular interest in **development economics** and **gender equality**.
+I currently serve as a **Statistical Specialist at the National Observatory on Violence**, part of Peru's Ministry of Women and Vulnerable Populations (MIMP), contributing to the analysis, quality and use of statistical information to inform policies addressing gender-based violence.
+
+My work focuses on **reproducible analytical workflows, statistical programming, administrative data systems, survey design, data visualization and digital public sector solutions**.
+
+I'm particularly interested in translating complex data into actionable evidence for more effective, transparent and equitable public decision-making.
 
 ---
 
-## <img src="https://media.giphy.com/media/juua9i2c2fA0AIp2iq/giphy.gif" width="26"> A little about me
+## <img src="https://media.giphy.com/media/juua9i2c2fA0AIp2iq/giphy.gif" width="26"> A Little About Me
 
+* 💜 **Statistical Specialist** — National Observatory on Violence, Ministry of Women and Vulnerable Populations (MIMP).
 * 🌍 **Government Analytics Fellow** — World Bank Government Analytics Program.
-* 🏛 **Data Processing & Information Specialist** at RENIEC.
-* 🎓 **Teaching Assistant** in Econometrics (Stata) at the Pontificia Universidad Católica del Perú (PUCP).
-* 🤝 **Co-founder** of Women in Economics Peru.
-* 💜 **Content Team Volunteer** at Hacedoras.
-* 📚 Former researcher at **Innovations for Poverty Action (IPA)** and former specialist at the **Ministry of Women and Vulnerable Populations (MIMP)** and the **Ministry of Housing, Construction and Sanitation (MVCS)**.
+* 🎓 **Econometrics Instructor (Stata)** — Pontificia Universidad Católica del Perú (PUCP).
+* 🏛️ **Former Data Processing & Information Specialist** — National Registry of Identification and Civil Status (RENIEC).
+* 🔬 **Former Research Analyst** — Innovations for Poverty Action (IPA).
+* 🤝 **Co-founder** — Women in Economics Peru.
+* 💜 **Content Team Volunteer** — Hacedoras.
+* 📚 Previous professional experience at the Ministry of Housing, Construction and Sanitation (MVCS).
 
 ---
 
 ## <img src="https://media.giphy.com/media/ZVik7pBtu9dNS/giphy.gif" width="26"> Research & Professional Interests
 
+* Gender-Based Violence Prevention & Gender Equality
 * Development Economics
-* Gender Equality & Women's Empowerment
 * Impact Evaluation & Causal Inference
+* Government Analytics & Administrative Data
+* Data Governance & Statistical Quality
 * Data Science for Public Policy
+* Public Sector Digital Innovation
+* Reproducible Research & Evidence-Based Decision-Making
 
 ---
 
 ## <img src="https://media.giphy.com/media/VbnUQpnihPSIgIXuZv/giphy.gif" width="26"> Technical Skills
 
-| Area                                   | Technologies                            |
-| -------------------------------------- | --------------------------------------- |
-| 💻 **Statistical Programming**         | Stata · R · Python · Google Apps Script |
-| 📋 **Survey Design & Data Collection** | SurveyCTO                               |
-| 📊 **Data Visualization**              | Power BI                                |
-| 📄 **Research & Documentation**        | LaTeX                                   |
+| Area | Technologies & Methods |
+|------|------------------------|
+| 💻 **Statistical Programming** | Stata · R · Python |
+| 📈 **Impact Evaluation** | Experimental & Quasi-Experimental Methods |
+| 📋 **Survey Design & Data Collection** | SurveyCTO · XLSForm |
+| 📊 **Data Visualization** | Power BI |
+| 🗂️ **Data Management & Automation** | Excel · Python (Pandas) · Google Apps Script |
+| 📄 **Research & Documentation** | LaTeX |
+| 🌎 **Geospatial Analysis** | ArcGIS · REDATAM |
+| 🌐 **Digital Tools & Deployment** | Web Applications · Vercel |
 
 ---
 
 ## <img src="https://media.giphy.com/media/3o7TKtnuHOHHUjR38Y/giphy.gif" width="26"> Featured Projects
 
+### 💜 National Datathon 2026 | MIMP
+
+**Web Platform · Public Sector Innovation · Data for Social Impact**
+
+Developed a web platform for Peru's **2026 National Datathon**, an initiative led by the Ministry of Women and Vulnerable Populations (MIMP) to promote data-driven solutions for preventing and reducing violence against girls, adolescents and women.
+
+The platform brings together competition guidelines, training resources, evaluation criteria, timelines and participation information, facilitating access to institutional and technical resources.
+
+The initiative encourages innovative analytical approaches and evidence-based proposals to address gender-based violence.
+
+**Key areas:** Web Development · Data Communication · Gender Equality · Public Sector Innovation
+
+🔗 **Explore the Platform**
+
+https://dataton-mimp-2026.vercel.app/
+
+---
+
 ### 📊 Violence Against Women Indicators Dashboard
 
-Developed a reproducible workflow in **R** to integrate, validate and harmonize administrative records from multiple public institutions. The resulting datasets were transformed into standardized indicators and visualized through an interactive **Power BI dashboard** supporting evidence-based public policy.
+**Administrative Data · Gender Statistics · Data Visualization**
 
-🔗 **Dashboard**
+Developed a reproducible workflow in **R** to integrate, validate and harmonize administrative records from multiple public institutions.
+
+The resulting datasets were transformed into standardized indicators and visualized through an interactive **Power BI dashboard**, supporting the monitoring and analysis of violence against women in Peru.
+
+The project emphasizes data consistency, comparability and accessibility of statistical information for public policy analysis.
+
+**Key areas:** R · Power BI · Administrative Data · Data Harmonization · Gender Statistics
+
+🔗 **Explore Dashboard**
 
 https://app.powerbi.com/view?r=eyJrIjoiZTdiNmUwZGItN2QzOS00OTY0LWExYWMtZWE1MzlhMTg1MjFmIiwidCI6IjY4MTljNDYzLTVkZWItNDA3MC1hY2I2LTlmZGQzY2FhZTk4NCJ9
 
@@ -76,21 +116,75 @@ https://app.powerbi.com/view?r=eyJrIjoiZTdiNmUwZGItN2QzOS00OTY0LWExYWMtZWE1MzlhM
 
 ### 🗳️ Political Harassment Observatory Dashboard
 
-Built an end-to-end data pipeline in **R** to standardize administrative records and develop an interactive **Power BI dashboard** for monitoring political harassment against women.
+**Gender Equality · Political Participation · Data Analytics**
 
-🔗 **Dashboard**
+Built an end-to-end analytical workflow in **R** to standardize administrative records and develop an interactive **Power BI dashboard** for monitoring political harassment against women.
+
+The project supports the accessibility and use of gender-related administrative information for statistical analysis and public policy monitoring.
+
+**Key areas:** R · Power BI · Administrative Data · Gender Equality · Political Participation
+
+🔗 **Explore Dashboard**
 
 https://app.powerbi.com/view?r=eyJrIjoiMzk4YjgxZDUtMzA4ZS00MThiLWE3YzEtNmE0ZjdjYjEzZTJjIiwidCI6IjY4MTljNDYzLTVkZWItNDA3MC1hY2I2LTlmZGQzY2FhZTk4NCJ9
 
 ---
 
+## 💜 Data for Gender Equality & Public Policy
+
+At the **National Observatory on Violence (MIMP)**, my work focuses on strengthening the production, analysis and dissemination of statistical information related to gender-based violence.
+
+My areas of work include:
+
+* Improving data quality, consistency, validity and traceability.
+* Strengthening administrative data management and statistical processes.
+* Developing analytical tools and interactive dashboards.
+* Supporting data governance and information management.
+* Promoting accessible and evidence-informed communication of statistics.
+* Contributing to digital innovation initiatives for public sector decision-making.
+
+My broader professional goal is to transform administrative and survey data into **reliable, actionable evidence that supports the design, monitoring and evaluation of public policies**.
+
+---
+
+## 🎓 Teaching & Knowledge Sharing
+
+As an econometrics instructor at the **Pontificia Universidad Católica del Perú (PUCP)**, I support students in applying statistical methods to real-world economic and policy questions.
+
+My teaching interests include:
+
+* Applied Econometrics
+* Causal Inference
+* Impact Evaluation
+* Statistical Programming in Stata
+* Reproducible Research
+* Applied Analysis Using Household Survey Data
+
+I am particularly interested in making quantitative methods more accessible through practical exercises, real datasets and reproducible analytical workflows.
+
+---
+
 ## <img src="https://media.giphy.com/media/L8K62iTDkzGX6/giphy.gif" width="26"> What You'll Find Here
 
-This GitHub brings together projects at the intersection of **economics, data science and public policy**. Most repositories focus on **impact evaluation, statistical programming, administrative data systems, survey design, interactive dashboards and teaching materials**, with an emphasis on reproducible research and evidence-based decision-making.
+This GitHub brings together projects at the intersection of **economics, data science, gender equality and public policy**.
+
+My repositories focus on:
+
+* 📈 **Econometrics & Impact Evaluation:** Statistical methods, causal inference and reproducible analysis.
+* 🏛️ **Government Analytics:** Administrative data processing, validation and automation.
+* 💜 **Gender & Public Policy:** Data-driven approaches to gender inequality and violence prevention.
+* 📋 **Survey Research:** Questionnaire programming, data collection and quality assurance.
+* 📊 **Data Visualization:** Interactive dashboards and analytical reporting.
+* 💻 **Digital Public Sector Solutions:** Web applications and tools for information accessibility.
+* 🎓 **Teaching Resources:** Stata exercises, econometrics applications and learning materials.
+
+Across these projects, I emphasize **methodological rigor, reproducibility, transparency and the practical use of data to inform public decisions**.
+
+---
 
 ## <img src="https://media.giphy.com/media/coxQHKASG60HrHtvkt/giphy.gif" width="26"> Let's Connect
 
-I'm always happy to connect with researchers, practitioners and students interested in **development economics, impact evaluation, public policy and data science**.
+I'm always happy to connect with researchers, practitioners and students interested in **development economics, gender equality, impact evaluation, government analytics and data science for public policy**.
 
 <p align="center">
 
@@ -102,6 +196,6 @@ I'm always happy to connect with researchers, practitioners and students interes
 
 <div align="center">
 
-*"Turning data into evidence that drives better public decisions."* 💙
+*"Better data. Stronger evidence. More equitable public policies."* 💜
 
 </div>
