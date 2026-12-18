@@ -86,8 +86,9 @@ I'm particularly interested in translating complex data into actionable evidence
 
 | Project | What it is | Stack | Links |
 |---|---|---|---|
-| 💜 **Evidence Bank** | 120 studies, services, indicators and official data on violence against women (Law No. 30364) | HTML · JS · JSON | [Site](https://banco-evidencias-mimp.vercel.app/) · [Code](https://github.com/aotero1703/mapa-evidencias-mimp) |
+| 💜 **Evidence Bank** | Site I built to organize research, services, indicators and official data on violence against women (Law No. 30364) | HTML · JS · JSON | [Site](https://banco-evidencias-mimp.vercel.app/) · [Code](https://github.com/aotero1703/mapa-evidencias-mimp) |
 | 🧭 **Priority Territories** | Interactive provincial map of Women's Emergency Center cases, rates per 100,000 | D3.js · Python | [Site](https://territorios-prioritarios-mimp.vercel.app/) · [Code](https://github.com/aotero1703/Territorios-Prioritarios) |
+| 📊 **Observatory Power BI dashboards** | 12 redesigned dashboards with data from INEI, MININTER, Judiciary, Public Prosecutor, MINSA, MINJUSDH and MIMP | Power BI | [Explore](https://aotero1703.github.io/#tableros) |
 | 🏆 **National Datathon 2026** | Microsite for MIMP's data-solutions challenge | Python · JS | [Site](https://dataton-mimp-2026.vercel.app/) · [Code](https://github.com/aotero1703/DATATON-WEB) |
 | 📈 **ENARES 2024 Pipeline** | Reproducible processing of the National Survey on Social Relations | Stata | [Code](https://github.com/aotero1703/ENARES) |
 | 🎓 **Automated Grading System** | Personalized grade reports and emails from Google Sheets | Apps Script | [Code](https://github.com/aotero1703/Automated-Student-Grading-System-Google-Apps-Script-) |
