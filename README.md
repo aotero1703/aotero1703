@@ -3,7 +3,7 @@
 
 # Hi, I'm Alexandra! <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30px">
 
-### Economist • Government Analytics Fellow • Data Science • Public Policy
+### Economist • Statistical Specialist • Data Science • Public Policy
 
 *Transforming data into evidence for more effective and equitable public policies.*
 
@@ -42,7 +42,7 @@ I'm particularly interested in translating complex data into actionable evidence
 ## <img src="https://media.giphy.com/media/juua9i2c2fA0AIp2iq/giphy.gif" width="26"> A Little About Me
 
 * 💜 **Statistical Specialist** — National Observatory on Violence, Ministry of Women and Vulnerable Populations (MIMP).
-* 🌍 **Government Analytics Fellow** — World Bank Government Analytics Program.
+* 🌍 **Former Government Analytics Fellow** — World Bank Government Analytics Program (completed October 2026).
 * 🎓 **Econometrics Instructor (Stata)** — Pontificia Universidad Católica del Perú (PUCP).
 * 🏛️ **Former Data Processing & Information Specialist** — National Registry of Identification and Civil Status (RENIEC).
 * 🔬 **Former Research Analyst** — Innovations for Poverty Action (IPA).
