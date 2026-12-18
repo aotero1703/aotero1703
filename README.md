@@ -89,7 +89,6 @@ I'm particularly interested in translating complex data into actionable evidence
 | 💜 **Evidence Bank** | 120 studies, services, indicators and official data on violence against women (Law No. 30364) | HTML · JS · JSON | [Site](https://banco-evidencias-mimp.vercel.app/) · [Code](https://github.com/aotero1703/mapa-evidencias-mimp) |
 | 🧭 **Priority Territories** | Interactive provincial map of Women's Emergency Center cases, rates per 100,000 | D3.js · Python | [Site](https://territorios-prioritarios-mimp.vercel.app/) · [Code](https://github.com/aotero1703/Territorios-Prioritarios) |
 | 🏆 **National Datathon 2026** | Microsite for MIMP's data-solutions challenge | Python · JS | [Site](https://dataton-mimp-2026.vercel.app/) · [Code](https://github.com/aotero1703/DATATON-WEB) |
-| ⚖️ **CMAN Agreement Tracker** | Compliance monitoring of High-Level Multisectoral Commission agreements, 2016–2026 | JS · Excel | [Site](https://cman-seguimiento.vercel.app/) · [Code](https://github.com/aotero1703/cman-seguimiento) |
 | 📈 **ENARES 2024 Pipeline** | Reproducible processing of the National Survey on Social Relations | Stata | [Code](https://github.com/aotero1703/ENARES) |
 | 🎓 **Automated Grading System** | Personalized grade reports and emails from Google Sheets | Apps Script | [Code](https://github.com/aotero1703/Automated-Student-Grading-System-Google-Apps-Script-) |
 | 🎬 **Recording Tools** | Bulk-download Zoom cloud recordings and split videos losslessly | PowerShell | [Code](https://github.com/aotero1703/zoom-descargar-grabaciones) |
