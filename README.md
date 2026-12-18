@@ -8,6 +8,10 @@
 *Transforming data into evidence for more effective and equitable public policies.*
 
 <p align="center">
+<a href="https://aotero1703.github.io/" target="_blank">
+<img src="https://img.shields.io/badge/Portfolio-6B3FA0?style=flat-square&logo=githubpages&logoColor=white"/>
+</a>
+
 <a href="https://www.linkedin.com/in/alexandra-otero-flores-31937214a/" target="_blank">
 <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white"/>
 </a>
@@ -77,6 +81,18 @@ I'm particularly interested in translating complex data into actionable evidence
 ---
 
 ## <img src="https://media.giphy.com/media/3o7TKtnuHOHHUjR38Y/giphy.gif" width="26"> Featured Projects
+
+> 🌐 **See all my work in one place: [aotero1703.github.io](https://aotero1703.github.io/)** (English / Español)
+
+| Project | What it is | Stack | Links |
+|---|---|---|---|
+| 💜 **Evidence Bank** | 120 studies, services, indicators and official data on violence against women (Law No. 30364) | HTML · JS · JSON | [Site](https://banco-evidencias-mimp.vercel.app/) · [Code](https://github.com/aotero1703/mapa-evidencias-mimp) |
+| 🧭 **Priority Territories** | Interactive provincial map of Women's Emergency Center cases, rates per 100,000 | D3.js · Python | [Site](https://territorios-prioritarios-mimp.vercel.app/) · [Code](https://github.com/aotero1703/Territorios-Prioritarios) |
+| 🏆 **National Datathon 2026** | Microsite for MIMP's data-solutions challenge | Python · JS | [Site](https://dataton-mimp-2026.vercel.app/) · [Code](https://github.com/aotero1703/DATATON-WEB) |
+| ⚖️ **CMAN Agreement Tracker** | Compliance monitoring of High-Level Multisectoral Commission agreements, 2016–2026 | JS · Excel | [Site](https://cman-seguimiento.vercel.app/) · [Code](https://github.com/aotero1703/cman-seguimiento) |
+| 📈 **ENARES 2024 Pipeline** | Reproducible processing of the National Survey on Social Relations | Stata | [Code](https://github.com/aotero1703/ENARES) |
+| 🎓 **Automated Grading System** | Personalized grade reports and emails from Google Sheets | Apps Script | [Code](https://github.com/aotero1703/Automated-Student-Grading-System-Google-Apps-Script-) |
+| 🎬 **Recording Tools** | Bulk-download Zoom cloud recordings and split videos losslessly | PowerShell | [Code](https://github.com/aotero1703/zoom-descargar-grabaciones) |
 
 ### 💜 National Datathon 2026 | MIMP
 
