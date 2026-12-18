@@ -200,7 +200,7 @@ Across these projects, I emphasize **methodological rigor, reproducibility, tran
 
 ## <img src="https://media.giphy.com/media/coxQHKASG60HrHtvkt/giphy.gif" width="26"> Let's Connect
 
-I'm always happy to connect with researchers, practitioners and students interested in **development economics, gender equality, impact evaluation, government analytics and data science for public policy**.
+I'm always happy to connect with researchers, policymakers, public servants and students interested in **development economics, gender equality, impact evaluation, government analytics and data science for public policy**.
 
 <p align="center">
 
