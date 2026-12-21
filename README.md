@@ -86,6 +86,7 @@ I'm particularly interested in translating complex data into actionable evidence
 
 | Project | What it is | Stack | Links |
 |---|---|---|---|
+| 🗂️ **Observatory Data & Evidence portal** | How violence data are produced, key indicators, dashboards by agency and publications, with an AI assistant | HTML · JS · AI | [Site](https://datos-evidencias-observatorio.vercel.app/) |
 | 💜 **Evidence Bank** | Site I built to organize research, services, indicators and official data on violence against women (Law No. 30364) | HTML · JS · JSON | [Site](https://banco-evidencias-mimp.vercel.app/) · [Code](https://github.com/aotero1703/mapa-evidencias-mimp) |
 | 🧭 **Priority Territories** | Interactive provincial map of Women's Emergency Center cases, rates per 100,000 | D3.js · Python | [Site](https://territorios-prioritarios-mimp.vercel.app/) · [Code](https://github.com/aotero1703/Territorios-Prioritarios) |
 | 📊 **Observatory Power BI dashboards** | 12 redesigned dashboards with data from INEI, MININTER, Judiciary, Public Prosecutor, MINSA, MINJUSDH and MIMP | Power BI | [Explore](https://aotero1703.github.io/#tableros) |
