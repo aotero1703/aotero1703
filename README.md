@@ -167,7 +167,7 @@ My broader professional goal is to transform administrative and survey data into
 
 ## 🎓 Teaching & Knowledge Sharing
 
-As an econometrics instructor at the **Pontificia Universidad Católica del Perú (PUCP)**, I support students in applying statistical methods to real-world economic and policy questions.
+As a part-time lecturer in the Department of Economics at the **Pontificia Universidad Católica del Perú (PUCP)**, I support students in applying statistical methods to real-world economic and policy questions.
 
 My teaching interests include:
 
