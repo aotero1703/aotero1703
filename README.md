@@ -43,7 +43,8 @@ I'm particularly interested in translating complex data into actionable evidence
 
 * 💜 **Statistical Specialist** — National Observatory on Violence, Ministry of Women and Vulnerable Populations (MIMP).
 * 🌍 **Former Government Analytics Fellow** — World Bank Government Analytics Program (completed October 2026).
-* 🎓 **Econometrics Instructor (Stata)** — Pontificia Universidad Católica del Perú (PUCP).
+* 🎓 **Part-time Lecturer** — Department of Economics, Pontificia Universidad Católica del Perú (PUCP).
+* 🎓 **B.A. in Economics** — Pontificia Universidad Católica del Perú (PUCP).
 * 🏛️ **Former Data Processing & Information Specialist** — National Registry of Identification and Civil Status (RENIEC).
 * 🔬 **Former Research Analyst** — Innovations for Poverty Action (IPA).
 * 🤝 **Co-founder** — Women in Economics Peru.
